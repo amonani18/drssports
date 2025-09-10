@@ -1,0 +1,24 @@
+<svg width="1200" height="600" viewBox="0 0 1200 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="redGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#D7261E;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F44336;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background gradient -->
+  <rect width="1200" height="600" fill="url(#redGradient)"/>
+  
+  <!-- Large DRS circle in center -->
+  <circle cx="600" cy="300" r="180" fill="#B71C1C" stroke="#FFFFFF" stroke-width="3"/>
+  
+  <!-- DRS text in the circle -->
+  <text x="600" y="320" font-family="Arial, sans-serif" font-size="64" font-weight="bold" text-anchor="middle" fill="white">DRS</text>
+  
+  <!-- Simple cricket bat -->
+  <rect x="480" y="180" width="6" height="100" fill="white" opacity="0.9"/>
+  <rect x="477" y="180" width="12" height="15" fill="white" opacity="0.9"/>
+  
+  <!-- Simple cricket ball -->
+  <circle cx="720" cy="200" r="20" fill="white" opacity="0.8"/>
+</svg>

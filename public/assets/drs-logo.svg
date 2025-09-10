@@ -1,0 +1,47 @@
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="redOrangeGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#C00000;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF6600;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#C00000;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF6600;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Outer circle with gradient border -->
+  <circle cx="100" cy="100" r="95" fill="none" stroke="url(#redOrangeGradient)" stroke-width="8"/>
+  
+  <!-- Top arc text: CONQUER EVERY OBSTACLE -->
+  <path id="topArc" d="M 30 100 A 70 70 0 0 1 170 100" fill="none"/>
+  <text font-family="Arial, sans-serif" font-size="12" font-weight="bold" fill="url(#textGradient)">
+    <textPath href="#topArc" startOffset="0%">
+      <tspan>CONQUER EVERY OBSTACLE</tspan>
+    </textPath>
+  </text>
+  
+  <!-- Three gradient stars -->
+  <g transform="translate(100, 70)">
+    <!-- Left star (dark red) -->
+    <polygon points="0,-8 2.5,-2.5 8,0 2.5,2.5 0,8 -2.5,2.5 -8,0 -2.5,-2.5" fill="#C00000"/>
+    <!-- Middle star (medium red) -->
+    <polygon points="0,-8 2.5,-2.5 8,0 2.5,2.5 0,8 -2.5,2.5 -8,0 -2.5,-2.5" fill="#D7261E" transform="translate(25, 0)"/>
+    <!-- Right star (orange-red) -->
+    <polygon points="0,-8 2.5,-2.5 8,0 2.5,2.5 0,8 -2.5,2.5 -8,0 -2.5,-2.5" fill="#FF6600" transform="translate(50, 0)"/>
+  </g>
+  
+  <!-- Horizontal line under stars -->
+  <line x1="40" y1="85" x2="160" y2="85" stroke="url(#redOrangeGradient)" stroke-width="2"/>
+  
+  <!-- DRS text -->
+  <text x="100" y="120" font-family="Arial, sans-serif" font-size="28" font-weight="bold" text-anchor="middle" fill="url(#textGradient)">DRS</text>
+  
+  <!-- Bottom arc text: drssportsglobal.com -->
+  <path id="bottomArc" d="M 170 100 A 70 70 0 0 1 30 100" fill="none"/>
+  <text font-family="Arial, sans-serif" font-size="10" fill="url(#textGradient)">
+    <textPath href="#bottomArc" startOffset="0%">
+      <tspan>drssportsglobal.com</tspan>
+    </textPath>
+  </text>
+</svg>
